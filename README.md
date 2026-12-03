@@ -6,10 +6,10 @@ Dearly lets a creator turn a name, personal message, and photos into an animated
 
 | Member | GitHub | Primary responsibility | Roll number |
 | --- | --- | --- | --- |
-| Dhruv | [tyagidhruv001](https://github.com/tyagidhruv001) | Backend | Not provided |
-| Vanshika | [vanshika1030](https://github.com/vanshika1030) | Motion and UI | Not provided |
-| Gopal | [gopal9621](https://github.com/gopal9621) | Creator frontend | Not provided |
-| Yashi Tiwari | [yashitiwari06](https://github.com/yashitiwari06) | Media and DevOps | Not provided |
+| Dhruv | [tyagidhruv001](https://github.com/tyagidhruv001) | Backend | 2415000548 |
+| Vanshika | [vanshika1030](https://github.com/vanshika1030) | Motion and UI |2415001745 |
+| Gopal | [gopal9621](https://github.com/gopal9621) | Creator frontend | 2415000611 |
+| Yashi Tiwari | [yashitiwari06](https://github.com/yashitiwari06) | Media and DevOps | 2415001841 |
 
 ## Links and delivery status
 
