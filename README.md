@@ -1,6 +1,26 @@
 # Dearly — PS13 Custom Occasion Page Generator
 
-A MERN occasion-page studio: React + Vite, Express, Node.js, and real MongoDB. Built for local practice. **No Git repository was created, no commits were made, and nothing is deployed.**
+Dearly lets a creator turn a name, personal message, and photos into an animated occasion page with a unique link. The project uses React + Vite, Express, Node.js, and MongoDB. It is configured for local practice; external deployment is disabled.
+
+## Team
+
+| Member | GitHub | Primary responsibility | Roll number |
+| --- | --- | --- | --- |
+| Dhruv | [tyagidhruv001](https://github.com/tyagidhruv001) | Backend | Not provided |
+| Vanshika | [vanshika1030](https://github.com/vanshika1030) | Motion and UI | Not provided |
+| Gopal | [gopal9621](https://github.com/gopal9621) | Creator frontend | Not provided |
+| Yashi Tiwari | [yashitiwari06](https://github.com/yashitiwari06) | Media and DevOps | Not provided |
+
+## Links and delivery status
+
+- Repository: [Btech_ICP_IB_PS13](https://github.com/vanshika1030/Btech_ICP_IB_PS13)
+- Local frontend: [127.0.0.1:5173](http://127.0.0.1:5173)
+- Local API: [127.0.0.1:4000/api/v1/health](http://127.0.0.1:4000/api/v1/health)
+- Live deployment and demo video: not provided; this build is configured for local use.
+
+## Stack
+
+React, Vite, React Router, Framer Motion and CSS on the frontend; Node.js, Express, Mongoose, MongoDB, Zod, bcrypt and JWT on the backend. Media uses a local adapter by default, with an optional Cloudinary integration.
 
 ## Run locally
 
@@ -108,6 +128,16 @@ Base URL `/api/v1`. Success `{ success: true, data }`; errors `{ success: false,
 
 ## Architecture
 
+```text
+Creator / viewer browser
+        | React + Vite (studio and /w/:slug)
+        v
+Express API (/api/v1)  --->  MongoDB (users, pages, wishes, views)
+        |
+        +--> local media files (default)
+        +--> Cloudinary (optional, requires credentials)
+```
+
 The React studio talks to the Express API. Express validates with Zod, authenticates with httpOnly JWT cookies, persists Mongoose documents in MongoDB, and serves authorized local media (or signs direct Cloudinary uploads). `/w/:slug` selects one lazy-loaded React template and composes shared animated sections from stored page data. The wizard reuses this exact renderer for preview. The public API removes owner IDs, password hashes and other private fields. Production Express injects OG metadata into the React HTML for shared links; the development proxy provides a crawler path too.
 
 ## Practice notes / known limits
@@ -120,10 +150,10 @@ The React studio talks to the Express API. Express validates with Zod, authentic
 - Unique visitors use a first-party cookie, not identity tracking. Clearing cookies creates a new visitor identity. Wishes also have an IP-per-page limit to resist cookie resets.
 - Views use a sliding 30-minute duplicate check plus a unique bucket index to resist concurrent duplicate requests.
 - Seeded people, greetings and wishes are clearly illustrative demo content. Photos are downloaded from Unsplash; source photo IDs and URLs are in `scripts/assets.mjs`. No customer testimonials or fabricated user metrics are represented as real.
-- `.env`, runtime data, dependencies and build output are excluded by `.gitignore`. No credentials are committed. No Git operations are needed.
+- `.env`, runtime data, dependencies and build output are excluded by `.gitignore`. Keep real service credentials out of Git.
 
 ## Suggested practice demonstration
 
 Sign up → create a Birthday page → add a name and message → upload real photos or import sample photos → reorder and caption → preview all three themes → choose a language and music → publish → open the URL and QR → edit while keeping the slug → inspect wishes and analytics → sign into admin and moderate. Also try empty publish, wrong passwords, a future reveal, an unknown slug and another user’s page ID.
 
-The PDF’s exam deliverables (team contributions, commit history, hosted deployment, voice-over video and mobile recording) are documentation/context for a real exam. This local practice implementation does not invent them or perform commits/deployments.
+The PDF’s exam deliverables (team contributions, commit history, hosted deployment, voice-over video and mobile recording) are documentation/context for a real exam. The repository has been pushed; a hosted deployment, team demo video, and phone recording have not been supplied.
