@@ -1,0 +1,8 @@
+node_modules
+dist
+.data
+tmp
+package-lock.json
+*.pdf
+public/demo
+public/audio
